@@ -9,6 +9,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/nikhila-20032006/test4/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/nikhila-20032006/test4/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/nikhila-20032006/test4/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/nikhila-20032006/test4/tree/master/0217-contains-duplicate) |
@@ -34,6 +35,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/nikhila-20032006/test4/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/nikhila-20032006/test4/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/nikhila-20032006/test4/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/nikhila-20032006/test4/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/nikhila-20032006/test4/tree/master/0231-power-of-two) |
