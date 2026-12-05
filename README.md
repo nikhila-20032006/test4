@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/nikhila-20032006/test4/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/nikhila-20032006/test4/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/nikhila-20032006/test4/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/nikhila-20032006/test4/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/nikhila-20032006/test4/tree/master/0066-plus-one) |
@@ -67,6 +68,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/nikhila-20032006/test4/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/nikhila-20032006/test4/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/nikhila-20032006/test4/tree/master/0283-move-zeroes) |
