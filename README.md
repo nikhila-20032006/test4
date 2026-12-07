@@ -13,6 +13,7 @@
 | [0035-search-insert-position](https://github.com/nikhila-20032006/test4/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/nikhila-20032006/test4/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nikhila-20032006/test4/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/nikhila-20032006/test4/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/nikhila-20032006/test4/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/nikhila-20032006/test4/tree/master/0283-move-zeroes) |
@@ -147,4 +148,8 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nikhila-20032006/test4/tree/master/0004-median-of-two-sorted-arrays) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/nikhila-20032006/test4/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
