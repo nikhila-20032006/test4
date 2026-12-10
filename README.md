@@ -8,6 +8,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/nikhila-20032006/test4/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/nikhila-20032006/test4/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/nikhila-20032006/test4/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/nikhila-20032006/test4/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/nikhila-20032006/test4/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -73,6 +74,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/nikhila-20032006/test4/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/nikhila-20032006/test4/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/nikhila-20032006/test4/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0088-merge-sorted-array) |
@@ -111,6 +113,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/nikhila-20032006/test4/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/nikhila-20032006/test4/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/nikhila-20032006/test4/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/nikhila-20032006/test4/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/nikhila-20032006/test4/tree/master/0217-contains-duplicate) |
